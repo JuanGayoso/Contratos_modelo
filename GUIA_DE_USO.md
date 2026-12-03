@@ -17,12 +17,12 @@ Use un contrato por cada contratado.
 |---|---|---|
 | Convenio: partes, objeto, documentos, documento base y firmas | `…_CONVENIO_Y_DATOS.docx` | Se completa |
 | Datos del Contrato: todo lo propio del proyecto | `…_CONVENIO_Y_DATOS.docx` | Se completa |
-| Condiciones Generales y anexos o módulos | `…_BASE.pdf` | **No** |
+| Condiciones Generales y anexos o módulos | `…_BASE.pdf` (referencia); `…_BASE.docx` para consulta | **No** |
 | Alcance y, en su caso, oferta y programa | Los preparan las Partes | Sí |
 
 ## 3. Pasos
 
-1. Descargue la base y el Convenio y Datos de **la misma versión**.
+1. Descargue el ZIP del modelo (`…_PLANTILLA.zip`). Trae la base y el Convenio y Datos de la misma versión, con sus huellas.
 2. Compruebe la huella de la base (ver el [README](README.md#integridad-huella-sha-256)). Debe coincidir con la escrita en el Convenio.
 3. Redacte el Alcance. Es el documento que más influye en el resultado.
 4. En los Datos, elija:
@@ -31,7 +31,7 @@ Use un contrato por cada contratado.
    - las opciones secundarias (X) que correspondan;
    - los anexos o módulos que rigen;
    - la ficha de la especialidad, en especialistas y estudios.
-5. Complete todos los espacios. Lo que no se use se llena con «No aplica».
+5. Complete todos los espacios del Word. El control de cambios ya viene activado: lo escrito quedará marcado; use la vista «Sin marcas» para leerlo limpio o generar el PDF de firma. Lo que no se use se llena con «No aplica».
 6. Si usa condiciones de satisfacción, fije los indicadores con la guía que trae el modelo **Completo** y anótelos en la matriz de los Datos.
 7. Haga revisar por un abogado el Convenio, los Datos, los anexos elegidos y las condiciones Z.
 8. Firmen las Partes. Adjunten o entreguen la base en PDF y conserven la misma copia.
