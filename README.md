@@ -1,0 +1,96 @@
+# Contratos modelo
+
+Modelos modulares de contrato para el sector de arquitectura, ingeniería y construcción en el Perú, organizados con la lógica de los contratos NEC (condiciones generales, opciones, anexos o módulos y Datos del Contrato). No son formularios NEC, no reproducen su texto ni están aprobados o respaldados por su titular.
+
+**Autor de los modelos:** Juan Germán Gayoso Arnillas
+
+> **Antes de usarlos.** Estos modelos no han sido certificados por un abogado dentro de este repositorio. Cada contrato requiere revisión legal y tributaria antes de firmarse. Ver [Estado y advertencias](#estado-y-advertencias).
+
+## Licencia
+
+**Creative Commons Atribución-CompartirIgual 4.0 Internacional ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)).** El texto legal está en [LICENSE](LICENSE).
+
+- Puede usarlos, copiarlos, adaptarlos y distribuirlos, también con fines comerciales.
+- **Atribución:** reconozca a los autores, enlace la licencia e indique si hizo cambios.
+- **CompartirIgual:** si distribuye una adaptación, hágalo bajo la misma licencia.
+
+Atribución sugerida: «Contratos modelo, de Juan Germán Gayoso Arnillas; derivados del modelo de Icónica Gestión. CC BY-SA 4.0. https://github.com/JuanGayoso/Contratos_modelo».
+
+## Agradecimientos
+
+Estos documentos tienen como antecedente los contratos modelo de **Icónica Gestión**. Gracias a quienes participaron en ellos:
+
+| Persona | Antecedente de diseño (base de los modelos de arquitectura, especialistas y subespecialidades) | Antecedente de construcción (base del modelo de obra) |
+|---|:---:|:---:|
+| Juan Germán Gayoso Arnillas | ✔ | ✔ |
+| Roxana Gayoso Arnillas | ✔ | |
+| Gabriela Manchego Valencia | ✔ | ✔ |
+
+## Los modelos
+
+| Modelo | Para qué | Versión | Archivos |
+|---|---|---|---|
+| Servicios de diseño arquitectónico | Proyectos de arquitectura | 1.1 | [Base (PDF)](modelos/01-diseno-arquitectonico/Diseno_Arquitectonico_v1.1_BASE.pdf) · [Convenio y Datos (Word)](modelos/01-diseno-arquitectonico/Diseno_Arquitectonico_v1.1_CONVENIO_Y_DATOS.docx) · [Completo (Word)](modelos/01-diseno-arquitectonico/Diseno_Arquitectonico_v1.1_COMPLETO.docx) |
+| Servicios de construcción | Ejecución de obra por módulos | 6.1 | [Base (PDF)](modelos/02-construccion/Construccion_v6.1_BASE.pdf) · [Convenio y Datos (Word)](modelos/02-construccion/Construccion_v6.1_CONVENIO_Y_DATOS.docx) · [Completo (Word)](modelos/02-construccion/Construccion_v6.1_COMPLETO.docx) |
+| Diseño de ingeniería (especialistas) | Estructuras, eléctricas, sanitarias, mecánicas, corrientes débiles y otras | 1.0 | [Base (PDF)](modelos/03-diseno-ingenieria-especialistas/Diseno_Ingenieria_v1.0_BASE.pdf) · [Convenio y Datos (Word)](modelos/03-diseno-ingenieria-especialistas/Diseno_Ingenieria_v1.0_CONVENIO_Y_DATOS.docx) · [Completo (Word)](modelos/03-diseno-ingenieria-especialistas/Diseno_Ingenieria_v1.0_COMPLETO.docx) |
+| Estudios y subespecialidades | Topografía, suelos, bioclimática, iluminación, interiorismo, paisajismo, arte, impacto vial, CIRA, monitoreo arqueológico, factibilidades y otros | 1.0 | [Base (PDF)](modelos/04-estudios-y-subespecialidades/Estudios_Consultorias_v1.0_BASE.pdf) · [Convenio y Datos (Word)](modelos/04-estudios-y-subespecialidades/Estudios_Consultorias_v1.0_CONVENIO_Y_DATOS.docx) · [Completo (Word)](modelos/04-estudios-y-subespecialidades/Estudios_Consultorias_v1.0_COMPLETO.docx) |
+
+- **Base (PDF):** Condiciones Generales y anexos o módulos. **No se modifica.** Es lo que se identifica con la huella.
+- **Convenio y Datos (Word):** lo único que se completa en cada contrato. Cita la base por su huella.
+- **Completo (Word):** el modelo íntegro, con la guía de preparación. Sirve para estudiarlo y para desarrollar nuevas versiones.
+
+## ¿Por qué tienen tantas páginas?
+
+Porque son **modulares**: cada archivo trae todas las opciones de precio y de controversias, las cláusulas opcionales y todos los anexos o fichas, y en cada contrato **solo rige lo que se elige**. La extensión de lo que realmente aplica es menor:
+
+| Modelo | Archivo completo | Base + Convenio y Datos | Aplicable: cláusulas normales | Aplicable: configuración habitual |
+|---|---:|---:|---:|---:|
+| Servicios de diseño arquitectónico | 31 | 21 + 8 | **18** | **21** |
+| Servicios de construcción | 30 | 21 + 7 | **18** | **20** |
+| Diseño de ingeniería (especialistas) | 34 | 23 + 7 | **19** | **23** |
+| Estudios y subespecialidades | 39 | 28 + 7 | **20** | **24** |
+
+Cifras en páginas A4, estimadas generando una copia recortada de cada modelo (conversión con LibreOffice; en Word pueden variar ligeramente).
+
+- **Cláusulas normales:** Convenio, Condiciones Generales, una opción de precio, una de controversias y Datos del Contrato, sin opciones secundarias ni anexos opcionales. En especialistas y estudios incluye una ficha; en construcción, un módulo de cada Parte.
+- **Configuración habitual:** lo anterior más integridad (anticorrupción y lavado de activos) y, según el modelo, propiedad intelectual, condiciones de satisfacción, trabajo de campo o los módulos usuales de obra.
+- La cifra de páginas que se firman o incorporan es la de la tercera columna: la base va completa, aunque parte de ella no rija.
+
+## Integridad: huella SHA-256
+
+| Documento base | SHA-256 |
+|---|---|
+| `Diseno_Arquitectonico_v1.1_BASE.pdf` | `400a76b0cb713275bdcb9858392c4864d1c6de5bfee7af72c92f04094402d521` |
+| `Construccion_v6.1_BASE.pdf` | `2a3a5fca85ebfda048ff0eefd9765a4c307c8aafa3fa69765d333ba4a13b5d47` |
+| `Diseno_Ingenieria_v1.0_BASE.pdf` | `d461ec8dce66a44239208a792e19020ce54e4198ddf7f02a1463b59c1e3aa5cf` |
+| `Estudios_Consultorias_v1.0_BASE.pdf` | `d03db1fb5a517f8893a635e7cc95e51299b5b1db8b4260a841bfb67420b05d83` |
+
+Las huellas de todos los archivos están en [SHA256SUMS.txt](SHA256SUMS.txt).
+
+**Comprobar una copia**
+
+```
+# Windows (PowerShell)
+Get-FileHash .\Diseno_Arquitectonico_v1.1_BASE.pdf -Algorithm SHA256
+# macOS
+shasum -a 256 Diseno_Arquitectonico_v1.1_BASE.pdf
+# Linux, todo el repositorio clonado
+sha256sum -c SHA256SUMS.txt
+```
+
+Si la huella coincide, el archivo es **íntegro y fiel** a la versión publicada: no hace falta volver a comparar el texto base. Eso no cubre los Datos del Contrato, los anexos elegidos ni las condiciones Z, que sí se revisan en cada contrato.
+
+La huella no es una firma: no prueba quién firmó ni que el contenido sea legalmente correcto. Para obligarse, las Partes firman el Convenio y los Datos (a mano o con firma digital, Ley N.° 27269), que citan la huella de la base.
+
+## Cómo usarlos
+
+Lea la [Guía de uso](GUIA_DE_USO.md).
+
+## Estado y advertencias
+
+- La revisión hecha hasta ahora es de redacción, estructura, numeración y diagramación. **Falta la revisión de un abogado habilitado.**
+- Las normas citadas pueden cambiar. Verifique su vigencia antes de cada firma; las fichas técnicas son un punto de partida y no se leyó el texto completo de todas las normas que mencionan.
+- Los indicadores sugeridos para las condiciones de satisfacción deben validarlos profesionales de cada especialidad.
+- No están pensados para contrataciones del Estado (Ley N.° 32069) ni para clientes consumidores (Ley N.° 29571) sin adaptación.
+- Error conocido en arquitectura v1.1: en el numeral 3 del Convenio sobra una palabra («que y que ha podido proponer cambios»). Se corregirá en una versión posterior, con nueva huella.
+- Se ofrecen tal como están, sin garantías, en los términos de la licencia.
